@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#121212">
+  <meta name="description" content="Midnight — tempat singgah untuk kopi hangat, cerita panjang, dan malam yang terasa lebih tenang.">
+  <title>Midnight — Temani Malammu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigasi utama -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda" aria-label="Midnight, ke Beranda">Midnight<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="nav-links">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#tentang">Tentang Kami</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero dengan foto kedai dan lapisan gelap -->
+    <section class="hero" id="beranda" aria-labelledby="hero-title">
+      <img class="hero-image" src="Image-Assets/caffe-late.png" alt="Ilustrasi latte Midnight dengan cahaya hangat untuk menemani malam" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-content container">
+        <p class="eyebrow">KOPI HANGAT, MALAM YANG PANJANG</p>
+        <h1 id="hero-title">Temukan tenang<br>di tengah <em>malam.</em></h1>
+        <p class="hero-copy">Saat kota mulai sunyi, selalu ada secangkir kopi yang siap menemani ceritamu.</p>
+        <a class="button button-primary" href="#menu">Lihat Menu <span aria-hidden="true">→</span></a>
+      </div>
+      <a class="hero-scroll" href="#menu" aria-label="Gulir ke menu"><span></span> GULIR UNTUK MENJELAJAH</a>
+    </section>
+
+    <!-- Menu minuman dan makanan dengan filter kategori -->
+    <section class="section menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">DIBUAT DENGAN HATI, DISAJIKAN HANGAT</p>
+          <h2 id="menu-title">Teman terbaik <em>malammu</em></h2>
+          <p>Racikan sederhana untuk menemani jeda, obrolan, dan ide-ide yang datang selepas senja.</p>
+        </div>
+
+        <div class="menu-filters" role="group" aria-label="Filter kategori menu">
+          <button class="filter-button is-active" type="button" data-filter="semua" aria-pressed="true">Semua</button>
+          <button class="filter-button" type="button" data-filter="kopi" aria-pressed="false">Kopi</button>
+          <button class="filter-button" type="button" data-filter="non-kopi" aria-pressed="false">Non-Kopi</button>
+          <button class="filter-button" type="button" data-filter="makanan" aria-pressed="false">Makanan</button>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card" data-category="kopi">
+            <div class="menu-image-wrap">
+              <img src="Image-Assets/expresso.png" alt="Ilustrasi espresso Midnight dengan crema keemasan" loading="lazy">
+              <span class="menu-tag">Kopi</span>
+            </div>
+            <div class="menu-card-content">
+              <div class="menu-card-heading"><h3>Espresso</h3><span>Rp 22.000</span></div>
+              <p>Ekstraksi biji pilihan yang pekat, kaya aroma, dan penuh karakter.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="kopi">
+            <div class="menu-image-wrap">
+              <img src="Image-Assets/caffe-late.png" alt="Ilustrasi caffè latte Midnight dengan seni latte" loading="lazy">
+              <span class="menu-tag">Kopi</span>
+            </div>
+            <div class="menu-card-content">
+              <div class="menu-card-heading"><h3>Midnight Latte</h3><span>Rp 32.000</span></div>
+              <p>Espresso dan susu lembut untuk rasa yang akrab dan menenangkan.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="kopi">
+            <div class="menu-image-wrap">
+              <img src="Image-Assets/cappuchino.png" alt="Ilustrasi cappuccino Midnight dengan taburan kakao" loading="lazy">
+              <span class="menu-tag">Kopi</span>
+            </div>
+            <div class="menu-card-content">
+              <div class="menu-card-heading"><h3>Cappuccino</h3><span>Rp 30.000</span></div>
+              <p>Perpaduan espresso, susu steamed, dan busa yang seimbang.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="kopi">
+            <div class="menu-image-wrap">
+              <img src="Image-Assets/kopi-caramel.png" alt="Ilustrasi caramel macchiato Midnight dengan sirup karamel" loading="lazy">
+              <span class="menu-tag">Kopi</span>
+            </div>
+            <div class="menu-card-content">
+              <div class="menu-card-heading"><h3>Caramel Macchiato</h3><span>Rp 35.000</span></div>
+              <p>Espresso berlapis susu dengan sentuhan karamel yang harum.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="non-kopi">
+            <div class="menu-image-wrap">
+              <img src="Image-Assets/cokelat%20-panas.png" alt="Ilustrasi cokelat panas Midnight dengan taburan cokelat" loading="lazy">
+              <span class="menu-tag">Non-Kopi</span>
+            </div>
+            <div class="menu-card-content">
+              <div class="menu-card-heading"><h3>Cokelat Hangat</h3><span>Rp 28.000</span></div>
+              <p>Cokelat pekat dengan susu hangat, nikmat dinikmati perlahan.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="non-kopi">
+            <div class="menu-image-wrap">
+              <img src="Image-Assets/macha%20latte.png" alt="Ilustrasi matcha latte Midnight dengan warna hijau lembut" loading="lazy">
+              <span class="menu-tag">Non-Kopi</span>
+            </div>
+            <div class="menu-card-content">
+              <div class="menu-card-heading"><h3>Matcha Latte</h3><span>Rp 30.000</span></div>
+              <p>Matcha pilihan dan susu creamy untuk jeda yang lebih ringan.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="makanan">
+            <div class="menu-image-wrap">
+              <img src="Image-Assets/crossaint-mentega.png" alt="Ilustrasi croissant mentega Midnight yang berlapis renyah" loading="lazy">
+              <span class="menu-tag">Makanan</span>
+            </div>
+            <div class="menu-card-content">
+              <div class="menu-card-heading"><h3>Croissant Mentega</h3><span>Rp 24.000</span></div>
+              <p>Pastri berlapis yang renyah, pas untuk teman kopi favoritmu.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="makanan">
+            <div class="menu-image-wrap">
+              <img src="Image-Assets/brownie-cokelat.png" alt="Ilustrasi brownies cokelat Midnight dengan tekstur fudgy" loading="lazy">
+              <span class="menu-tag">Makanan</span>
+            </div>
+            <div class="menu-card-content">
+              <div class="menu-card-heading"><h3>Brownies Cokelat</h3><span>Rp 26.000</span></div>
+              <p>Potongan brownies lembut dengan rasa cokelat yang intens.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cerita singkat tentang Midnight -->
+    <section class="section about-section" id="tentang" aria-labelledby="about-title">
+      <div class="container about-layout">
+        <div class="about-image-wrap">
+          <img src="Image-Assets/logo.png" alt="Logo Midnight dengan ilustrasi bulan sabit dan cangkir kopi" loading="lazy">
+          <span class="about-image-note">IDENTITAS MIDNIGHT</span>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">CERITA KAMI</p>
+          <h2 id="about-title">Ruang kecil untuk<br><em>malam yang berarti.</em></h2>
+          <p>Midnight lahir dari hal sederhana: keinginan untuk punya tempat yang tetap terasa hangat, bahkan ketika hari sudah larut. Di sini, kopi diracik dengan teliti dan setiap orang selalu punya ruang untuk jadi dirinya sendiri.</p>
+          <p>Datang untuk secangkir kopi, tinggal untuk suasananya. Kami senang menjadi bagian kecil dari ceritamu.</p>
+          <a class="text-link" href="#kontak">Kenali kami lebih dekat <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak, informasi kedai, dan formulir -->
+    <section class="section contact-section" id="kontak" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">KAMI MENUNGGU CERITAMU</p>
+          <h2 id="contact-title">Sapa kami <em>kapan saja</em></h2>
+          <p>Ada yang ingin ditanyakan atau sekadar ingin menyapa? Kirim pesan untuk kami.</p>
+        </div>
+        <div class="contact-layout">
+          <div class="contact-details">
+            <div class="contact-detail">
+              <span class="detail-icon" aria-hidden="true">⌖</span>
+              <div><h3>Alamat</h3><p>Jl. Senja No. 24, Bandung, Jawa Barat</p></div>
+            </div>
+            <div class="contact-detail">
+              <span class="detail-icon" aria-hidden="true">◷</span>
+              <div><h3>Jam Buka</h3><p>Setiap hari<br>16.00 – 01.00 WIB</p></div>
+            </div>
+            <div class="contact-detail">
+              <span class="detail-icon" aria-hidden="true">@</span>
+              <div><h3>Email</h3><p><a href="mailto:sapa@midnight.coffee">sapa@midnight.coffee</a></p></div>
+            </div>
+          </div>
+          <form class="contact-form" id="contact-form">
+            <div class="form-field">
+              <label for="name">Nama</label>
+              <input id="name" name="name" type="text" placeholder="Namamu" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="nama@email.com" autocomplete="email" required>
+            </div>
+            <div class="form-field">
+              <label for="message">Pesan</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tulis pesanmu di sini..." required></textarea>
+            </div>
+            <button class="button button-primary form-submit" type="submit">Kirim Pesan <span aria-hidden="true">→</span></button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer dan tautan sosial -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand footer-brand" href="#beranda">Midnight<span>.</span></a>
+      <p class="footer-note">Temani malammu, satu cangkir dalam satu waktu.</p>
+      <div class="social-links" aria-label="Media sosial">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a>
+      </div>
+      <p class="copyright">© <span id="current-year">2026</span> Midnight. Dibuat dengan hangat.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
